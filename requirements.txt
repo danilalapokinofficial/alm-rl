@@ -1,0 +1,7 @@
+torch>=2.0
+gymnasium[mujoco]>=1.0.0
+numpy
+matplotlib
+tensorboard
+tqdm
+jupyter
